@@ -1,0 +1,106 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.0/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "color": "#2563eb",
+          "name": "Primary",
+          "slug": "primary"
+        },
+        {
+          "color": "#1e40af",
+          "name": "Primary Dark",
+          "slug": "primary-dark"
+        },
+        {
+          "color": "#10b981",
+          "name": "Secondary",
+          "slug": "secondary"
+        },
+        {
+          "color": "#f59e0b",
+          "name": "Accent",
+          "slug": "accent"
+        },
+        {
+          "color": "#1f2937",
+          "name": "Text Dark",
+          "slug": "text-dark"
+        },
+        {
+          "color": "#6b7280",
+          "name": "Text Light",
+          "slug": "text-light"
+        },
+        {
+          "color": "#f9fafb",
+          "name": "Background Light",
+          "slug": "bg-light"
+        },
+        {
+          "color": "#ffffff",
+          "name": "Background White",
+          "slug": "bg-white"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Poppins\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "name": "Poppins",
+          "slug": "poppins"
+        },
+        {
+          "fontFamily": "\"Playfair Display\", serif",
+          "name": "Playfair Display",
+          "slug": "playfair"
+        }
+      ],
+      "fontSizes": [
+        {
+          "size": "0.875rem",
+          "name": "Small",
+          "slug": "small"
+        },
+        {
+          "size": "1rem",
+          "name": "Normal",
+          "slug": "normal"
+        },
+        {
+          "size": "1.25rem",
+          "name": "Large",
+          "slug": "large"
+        },
+        {
+          "size": "1.5rem",
+          "name": "Extra Large",
+          "slug": "extra-large"
+        },
+        {
+          "size": "2rem",
+          "name": "2XL",
+          "slug": "2xl"
+        },
+        {
+          "size": "2.5rem",
+          "name": "3XL",
+          "slug": "3xl"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#1f2937"
+    },
+    "typography": {
+      "fontFamily": "\"Poppins\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "lineHeight": "1.6"
+    }
+  }
+}
